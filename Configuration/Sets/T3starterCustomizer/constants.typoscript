@@ -1,0 +1,4 @@
+t3starter.customizer {
+  cssData = field:pages // levelfield:-1,tx_t3starter_customizer_css,slide
+  templateRootPath = EXT:t3starter_customizer/Resources/Private/Pages/Templates/
+}

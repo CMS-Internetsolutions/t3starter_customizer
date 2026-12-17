@@ -1,0 +1,4 @@
+name: t3starter/t3starter-customizer
+label: T3Starter Customizer
+dependencies:
+  - t3starter/site-mastertheme

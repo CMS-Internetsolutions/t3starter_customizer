@@ -1,0 +1,7 @@
+<f:if condition="{customizerEnabled}">
+    <f:then>
+        <f:asset.script identifier="customizerjs" src="EXT:t3starter_customizer/Resources/Public/Javascript/customizer/customizer.js" defer="true"/>
+        <f:render partial="Customizer/Customizer-generated-styles.html"/>
+        <f:render partial="Customizer/Customizer-modal.html"/>
+    </f:then>
+</f:if>

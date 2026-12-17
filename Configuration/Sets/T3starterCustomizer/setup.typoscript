@@ -1,0 +1,47 @@
+page {
+  10 {
+    variables {
+      customizerEnabled = TEXT
+      customizerEnabled {
+        value = 1
+      }
+    }
+  }
+  headerData {
+    10 {
+      variables {
+        customizerEnabled = TEXT
+        customizerEnabled {
+          value = 1
+        }
+      }
+    }
+    15 = TEXT
+    15 {
+      data = {$t3starter.customizer.cssData}
+      if.isTrue.data = {$t3starter.customizer.cssData}
+      wrap = <style>|</style>
+    }
+    20 = FLUIDTEMPLATE
+    20 {
+      templateName = GoogleFonts
+      templateRootPaths.115 = {$t3starter.customizer.templateRootPath}
+      variables {
+        customizerEnabled = TEXT
+        customizerEnabled.value = 1
+      }
+    }
+  }
+  footerData {
+    20 = FLUIDTEMPLATE
+    20 {
+      templateName = Customizer
+      templateRootPaths.115 = {$t3starter.customizer.templateRootPath}
+      partialRootPaths.115 = EXT:t3starter_customizer/Resources/Private/Pages/Partials/
+      variables {
+        customizerEnabled = TEXT
+        customizerEnabled.value = 1
+      }
+    }
+  }
+}

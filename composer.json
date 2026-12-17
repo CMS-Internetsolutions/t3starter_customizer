@@ -1,0 +1,25 @@
+{
+    "name": "t3starter/t3starter-customizer",
+    "type": "typo3-cms-extension",
+    "description": "Optional theme customizer for the T3Starter site mastertheme.",
+    "homepage": "https://www.t3starter.de",
+    "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "T3STARTER",
+            "email": "info@t3starter.de",
+            "role": "Developer",
+            "homepage": "https://www.t3starter.de"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "t3starter/site-mastertheme": "*",
+        "typo3/cms-core": "^13.4 || ^14.0"
+    },
+    "extra": {
+        "typo3/cms": {
+            "extension-key": "t3starter_customizer"
+        }
+    }
+}
