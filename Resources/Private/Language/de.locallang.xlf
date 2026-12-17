@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="de" original="EXT:t3starter_customizer/Resources/Private/Language/de.locallang.xlf" datatype="plaintext" product-name="t3starter_customizer">
+        <body>
+            <trans-unit id="customizer.modal.title" resname="customizer.modal.title"><source>Your custom styles</source><target>Eigene Stile</target></trans-unit>
+            <trans-unit id="customizer.close" resname="customizer.close"><source>Close</source><target>Schließen</target></trans-unit>
+            <trans-unit id="customizer.modal.description" resname="customizer.modal.description"><source>Copy the generated styles below, wrap them in a style tag, and place them in the head section of your HTML document.</source><target>Kopieren Sie die unten generierten Stile, schließen Sie sie in ein Style-Tag ein und fügen Sie dieses im Head-Bereich Ihres HTML-Dokuments ein.</target></trans-unit>
+            <trans-unit id="customizer.modal.warning" resname="customizer.modal.warning"><source>IMPORTANT:</source><target>WICHTIG:</target></trans-unit>
+            <trans-unit id="customizer.modal.warning.instruction" resname="customizer.modal.warning.instruction"><source>For these styles to take effect, place them below:</source><target>Damit diese Stile wirksam werden, fügen Sie sie unterhalb dieser Zeile ein:</target></trans-unit>
+            <trans-unit id="customizer.button.copyStyles" resname="customizer.button.copyStyles"><source>Copy styles</source><target>Stile kopieren</target></trans-unit>
+            <trans-unit id="customizer.button.copied" resname="customizer.button.copied"><source>Copied!</source><target>Kopiert!</target></trans-unit>
+            <trans-unit id="customizer.button.customize" resname="customizer.button.customize"><source>Customize</source><target>Anpassen</target></trans-unit>
+            <trans-unit id="customizer.section.colors" resname="customizer.section.colors"><source>Colors</source><target>Farben</target></trans-unit>
+            <trans-unit id="customizer.color.primary" resname="customizer.color.primary"><source>Primary</source><target>Primär</target></trans-unit>
+            <trans-unit id="customizer.color.warning" resname="customizer.color.warning"><source>Warning</source><target>Warnung</target></trans-unit>
+            <trans-unit id="customizer.color.info" resname="customizer.color.info"><source>Info</source><target>Information</target></trans-unit>
+            <trans-unit id="customizer.color.success" resname="customizer.color.success"><source>Success</source><target>Erfolg</target></trans-unit>
+            <trans-unit id="customizer.color.danger" resname="customizer.color.danger"><source>Danger</source><target>Gefahr</target></trans-unit>
+            <trans-unit id="customizer.section.typography" resname="customizer.section.typography"><source>Typography</source><target>Typografie</target></trans-unit>
+            <trans-unit id="customizer.field.googleFontUrl" resname="customizer.field.googleFontUrl"><source>Google font URL</source><target>Google-Font-URL</target></trans-unit>
+            <trans-unit id="customizer.field.fontFamily" resname="customizer.field.fontFamily"><source>Font family</source><target>Schriftfamilie</target></trans-unit>
+            <trans-unit id="customizer.field.rootFontSize" resname="customizer.field.rootFontSize"><source>Root font size, rem</source><target>Root-Schriftgröße, rem</target></trans-unit>
+            <trans-unit id="customizer.field.bodyFontSize" resname="customizer.field.bodyFontSize"><source>Body font size, rem</source><target>Schriftgröße des Fließtexts, rem</target></trans-unit>
+            <trans-unit id="customizer.section.borders" resname="customizer.section.borders"><source>Borders / Rounding</source><target>Rahmen / Ecken</target></trans-unit>
+            <trans-unit id="customizer.field.borderWidth" resname="customizer.field.borderWidth"><source>Border width, px</source><target>Rahmenbreite, px</target></trans-unit>
+            <trans-unit id="customizer.field.borderRadius" resname="customizer.field.borderRadius"><source>Rounded base, rem</source><target>Basis-Eckenradius, rem</target></trans-unit>
+            <trans-unit id="customizer.field.roundedSm" resname="customizer.field.roundedSm"><source>Rounded SM</source><target>Abgerundet SM</target></trans-unit>
+            <trans-unit id="customizer.field.roundedLg" resname="customizer.field.roundedLg"><source>Rounded LG</source><target>Abgerundet LG</target></trans-unit>
+            <trans-unit id="customizer.field.roundedXl" resname="customizer.field.roundedXl"><source>Rounded XL</source><target>Abgerundet XL</target></trans-unit>
+            <trans-unit id="customizer.field.rounded2xl" resname="customizer.field.rounded2xl"><source>Rounded 2XL</source><target>Abgerundet 2XL</target></trans-unit>
+            <trans-unit id="customizer.field.roundingMultiplier" resname="customizer.field.roundingMultiplier"><source>= Rounded base multiplied by</source><target>= Basis-Eckenradius multipliziert mit</target></trans-unit>
+            <trans-unit id="customizer.button.reset" resname="customizer.button.reset"><source>Reset</source><target>Zurücksetzen</target></trans-unit>
+            <trans-unit id="customizer.button.showStyles" resname="customizer.button.showStyles"><source>Show styles</source><target>Stile anzeigen</target></trans-unit>
+        </body>
+    </file>
+</xliff>
