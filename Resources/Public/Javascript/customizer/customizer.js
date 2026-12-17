@@ -91,10 +91,11 @@
     window.location.reload()
   }));
   const B = document.getElementById("copy-styles-btn");
+  const copyLabel = B.querySelector(".customizer-copy-label");
   B.addEventListener("click", (e => {
     const t = document.createRange();
-    t.selectNode(o), window.getSelection().removeAllRanges(), window.getSelection().addRange(t), navigator.clipboard.writeText(o.innerHTML), e.currentTarget.innerHTML = '<svg class="me-2 ms-n1" width="1em" height="1em" viewBox="0 -300 300 300" fill="currentColor" aria-hidden="true" focusable="false"><path d="M275 -237 Q279 -234 279 -229 Q279 -224 275 -221 L124 -69 Q120 -65 115 -65 Q110 -65 108 -69 L33 -144 Q29 -147 29 -152 Q29 -157 33 -160 Q37 -163 41 -163 Q46 -164 49 -160 L116 -92 L260 -237 Q262 -240 266 -240 Q271 -240 275 -237 Z" /></svg>Copied!', setTimeout((function () {
-      B.innerHTML = '<svg class="me-2 ms-n1" width="1em" height="1em" viewBox="0 -300 300 300" fill="currentColor" aria-hidden="true" focusable="false"><path d="M274 -199 Q264 -209 250 -209 L210 -209 L210 -250 Q210 -264 200 -274 Q190 -285 175 -285 L50 -285 Q36 -285 25 -274 Q15 -264 15 -250 L15 -125 Q15 -111 25 -100 Q35 -90 50 -90 L90 -90 L90 -50 Q90 -36 100 -26 Q110 -16 124 -16 L249 -16 Q263 -16 273 -26 Q283 -36 283 -50 L283 -175 Q284 -181 282 -187 Q280 -194 274 -199 Z M50 -110 Q44 -110 39 -114 Q35 -119 35 -125 L35 -250 Q35 -256 39 -260 Q44 -265 50 -265 L175 -265 Q181 -265 185 -260 Q190 -256 190 -250 L190 -125 Q190 -121 189 -119 L185 -114 Q182 -111 180 -110 Q179 -109 174 -109 L50 -109 L50 -110 Z M265 -50 Q265 -42 260 -38 Q255 -34 249 -34 L125 -34 Q117 -34 113 -39 Q109 -44 109 -50 L109 -90 L179 -90 Q183 -90 184 -91 L185 -91 Q186 -91 188 -92 L189 -92 L191 -93 Q193 -95 195 -95 L200 -99 L204 -104 Q206 -106 206 -110 L206 -111 Q206 -112 208 -114 L208 -117 Q209 -119 209 -120 L209 -190 L250 -190 Q258 -190 262 -185 Q266 -180 266 -174 L266 -50 L265 -50 Z" /></svg>Copy styles'
+    t.selectNode(o), window.getSelection().removeAllRanges(), window.getSelection().addRange(t), navigator.clipboard.writeText(o.innerHTML), copyLabel.textContent = B.dataset.copiedLabel, setTimeout((function () {
+      copyLabel.textContent = B.dataset.copyLabel
     }), 2e3)
   }))
 })();
