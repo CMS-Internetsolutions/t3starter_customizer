@@ -9,5 +9,5 @@ use TYPO3\CMS\Core\Utility\ExtensionManagementUtility;
 ExtensionManagementUtility::addStaticFile(
     't3starter_customizer',
     'Configuration/Sets/T3starterCustomizer',
-    'T3Starter Customizer'
+    'LLL:EXT:t3starter_customizer/Resources/Private/Language/locallang.xlf:staticTemplate.customizer'
 );
