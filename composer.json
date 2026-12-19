@@ -19,7 +19,11 @@
     },
     "extra": {
         "typo3/cms": {
-            "extension-key": "t3starter_customizer"
+            "extension-key": "t3starter_customizer",
+            "version": "1.0.0",
+            "Package": {
+                "providesPackages": {}
+            }
         }
     }
 }
