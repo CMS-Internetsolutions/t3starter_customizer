@@ -14,7 +14,7 @@ $EM_CONF[$_EXTKEY] = [
     'constraints' => [
         'depends' => [
             'typo3' => '13.4.0-14.99.99',
-            'site_mastertheme' => '1.0.0-1.0.1',
+            'site_mastertheme' => '1.0.0-1.1.1',
         ],
         'conflicts' => [],
         'suggests' => [],

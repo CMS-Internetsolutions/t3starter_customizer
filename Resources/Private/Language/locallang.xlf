@@ -31,6 +31,7 @@
             <trans-unit id="customizer.field.roundingMultiplier" resname="customizer.field.roundingMultiplier"><source>= Rounded base multiplied by</source></trans-unit>
             <trans-unit id="customizer.button.reset" resname="customizer.button.reset"><source>Reset</source></trans-unit>
             <trans-unit id="customizer.button.showStyles" resname="customizer.button.showStyles"><source>Show styles</source></trans-unit>
+            <trans-unit id="staticTemplate.customizer" resname="staticTemplate.customizer"><source>T3Starter Customizer</source></trans-unit>
         </body>
     </file>
 </xliff>
